@@ -1,0 +1,47 @@
+# Business profile — replace every field with your own.
+# Read by the bot to build the AI system prompt and to decide when to use
+# off-hours templates.
+
+name: "Sample Boutique"
+description: "We sell handmade modest fashion for women in Indonesia and the wider SEA region. All items are designed in Jakarta and produced in small batches."
+brand_voice: "warm, helpful, slightly informal — like a knowledgeable friend, not a corporate brand"
+
+# Used to pick an appropriate off-hours greeting and to set timezone-aware
+# behavior. IANA timezone string.
+timezone: "Asia/Jakarta"
+
+# Schedule — uses simple 24h ranges or "closed".
+# Bot will tag off-hours messages with the off_hours_template before AI processing.
+hours:
+  monday: "09:00-21:00"
+  tuesday: "09:00-21:00"
+  wednesday: "09:00-21:00"
+  thursday: "09:00-21:00"
+  friday: "09:00-21:00"
+  saturday: "10:00-18:00"
+  sunday: closed
+
+# Prepended to every off-hours auto-reply. The bot still answers their question,
+# but flags the human-followup expectation.
+off_hours_template: |
+  Thanks for messaging us! Our team is currently offline (our hours are Mon-Fri 9am-9pm,
+  Sat 10am-6pm Jakarta time). I can help with general questions right now — for anything
+  needing human follow-up we'll reply first thing in the morning.
+
+# Optional product / link catalog. The AI is told about these so it can answer
+# "what do you sell" and "do you have X" naturally.
+products:
+  - name: "Embroidered linen tunic"
+    price: "Rp 480,000"
+    url: "https://sampleboutique.id/p/linen-tunic"
+    summary: "Loose-fit, 100% linen, sizes S-XXL, available in cream/sage/terracotta"
+
+  - name: "Cotton wide-leg pants"
+    price: "Rp 320,000"
+    url: "https://sampleboutique.id/p/wide-leg-pants"
+    summary: "High-waist, drawstring, sizes S-XL, available in 6 colors"
+
+# Optional default language (ISO 639-1). If unset the bot auto-detects from
+# each incoming message. Override per-message by including the language token
+# in the user message itself.
+default_language: "en"

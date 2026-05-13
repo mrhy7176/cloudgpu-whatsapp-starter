@@ -1,0 +1,30 @@
+# Sample FAQ for a fictional clothing store. Replace with your own.
+# Each entry has:
+#   keywords: a list of trigger words; if a user's message contains enough of
+#             them the bot replies with `answer` directly (no AI call, free).
+#   answer:   what to send back to the user.
+#
+# Non-matching messages fall through to AI which sees this whole file as
+# context so it can answer ad-hoc questions consistent with the FAQ.
+
+faq:
+  - keywords: ["shipping", "deliver", "delivery", "ship"]
+    answer: "We offer free shipping on orders over $50. Standard orders take 3-5 business days within Indonesia, 7-14 days internationally."
+
+  - keywords: ["return", "refund", "exchange"]
+    answer: "You can return any unworn item within 30 days for a full refund. Just reply with your order number and we'll send the return instructions."
+
+  - keywords: ["size", "sizing", "fit", "measurement"]
+    answer: "Our sizes run true to international standards. If you're between sizes, we recommend going up one. The product page has full measurements in cm and inches."
+
+  - keywords: ["hours", "open", "closed", "time"]
+    answer: "We're open Monday to Friday 9am-9pm and Saturday 10am-6pm Jakarta time. We respond to WhatsApp 24/7 with auto-replies and our team follows up during business hours."
+
+  - keywords: ["payment", "pay", "card", "bank", "transfer"]
+    answer: "We accept GoPay, OVO, DANA, bank transfer (BCA, Mandiri, BRI), and major credit cards. Cash on delivery is available for Jakarta and Surabaya."
+
+  - keywords: ["where", "location", "address", "store", "shop"]
+    answer: "We're online-only with warehouses in Jakarta (Tangerang) and Surabaya. You can also try our products at our pop-up locations — follow @ourstore on Instagram for the schedule."
+
+  - keywords: ["whatsapp", "contact", "human", "agent", "support"]
+    answer: "A team member will get back to you within business hours. For urgent issues with an existing order, please share your order number so they can help faster."
